@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Videos | Onaiza Aleem</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <div class="brand">
+          <div class="brand-title">Onaiza Aleem | Creative Cooking & Food Science</div>
+          <div class="brand-subtitle">Where cooking meets creativity and food science.</div>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="recipes.html">Recipes</a>
+          <a href="videos.html" class="active">Videos</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="section-header">
+          <h1 class="section-title">Videos</h1>
+          <p class="section-subtitle">
+            Long‑form walkthroughs, short experiments, and food‑science breakdowns from YouTube @onaizacooks.
+          </p>
+        </div>
+
+        <!-- Main Videos Grid -->
+        <div class="grid grid-2">
+
+          <!-- Video 1 -->
+          <article class="card">
+            <div class="card-thumb">
+              <iframe
+                width="100%"
+                height="100%"
+                src="https://www.youtube.com/embed/VIDEO_ID_1"
+                title="Cooking video"
+                frameborder="0"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <h2 class="card-title">Video title #1</h2>
+            <p class="card-meta">Short description • Technique • Science angle.</p>
+          </article>
+
+          <!-- Video 2 -->
+          <article class="card">
+            <div class="card-thumb">
+              <iframe
+                width="100%"
+                height="100%"
+                src="https://www.youtube.com/embed/VIDEO_ID_2"
+                title="Cooking video"
+                frameborder="0"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <h2 class="card-title">Video title #2</h2>
+            <p class="card-meta">Short description • Technique • Science angle.</p>
+          </article>
+
+        </div>
+
+        <!-- AdSense-ready container -->
+        <div class="ad-container">
+          <!-- Add AdSense code here -->
+          <span>Ad space – videos page.</span>
+        </div>
+
+        <!-- Shorts Section -->
+        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.06); margin: 2rem 0;" />
+
+        <div class="section-header">
+          <h2 class="section-title">YouTube Shorts</h2>
+          <p class="section-subtitle">Fast, vertical clips from the kitchen.</p>
+        </div>
+
+        <div class="grid grid-3">
+
+          <!-- Short 1 (Your real Short) -->
+          <article class="card">
+            <div class="card-thumb">
+              <iframe
+                width="100%"
+                height="100%"
+                src="https://www.youtube.com/embed/wobo4lX_E8E"
+                title="Lahori Fish Fry Short"
+                frameborder="0"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <h3 class="card-title">Lahori Fish Fry</h3>
+            <p class="card-meta">Crispy, spicy, street‑style fish fry.</p>
+          </article>
+
+          <!-- Short 2 placeholder -->
+          <article class="card">
+            <div class="card-thumb">
+              <img src="assets/img/placeholder.jpg" alt="Short placeholder" />
+            </div>
+            <h3 class="card-title">Short #2</h3>
+            <p class="card-meta">Add another Short later.</p>
+          </article>
+
+          <!-- Short 3 placeholder -->
+          <article class="card">
+            <div class="card-thumb">
+              <img src="assets/img/placeholder.jpg" alt="Short placeholder" />
+            </div>
+            <h3 class="card-title">Short #3</h3>
+            <p class="card-meta">Add another Short later.</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Onaiza Aleem. All rights reserved.</span>
+      <span>Watch. Learn. Cook with confidence.</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
